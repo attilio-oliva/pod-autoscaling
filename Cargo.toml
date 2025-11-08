@@ -1,0 +1,11 @@
+[package]
+name = "pod-autoscaling"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+futures = "0.3.31"
+k8s-openapi = { version = "0.26.0", features = ["v1_33"] }
+kube = { version = "2.0.1", features = ["runtime", "client", "derive"] }
+thiserror = "2.0.17"
+tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread"] }
